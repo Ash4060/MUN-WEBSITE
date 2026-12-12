@@ -1,3 +1,0 @@
-# Netscape HTTP Cookie File
-# Written by HTTrack Website Copier
-#HttpOnly_.landonorris.com	TRUE	/	TRUE	0	_cfuvid	8rT5W93bgHtx_FS0.XQsWIJtZeVdjfLFtJ9V8c.JEAE-1797009331.9789875-1.0.1.1-gF3q6I7h6sjvzvF24xBvth6gh.vHvlSQvBmTLIDT7fo
